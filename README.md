@@ -38,7 +38,7 @@ any OpenAI-compatible AI API.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/ai-content-assistant.git
+git clone https://github.com/kent680/ai-content-assistant.git
 cd ai-content-assistant
 ```
 
