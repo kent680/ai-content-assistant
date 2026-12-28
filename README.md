@@ -27,11 +27,9 @@ any OpenAI-compatible AI API.
 
 ## 📸 Screenshots
 
-<!-- TODO: add real screenshots here, e.g. docs/screenshots/home.png -->
-
 | Home | Generated titles |
 | --- | --- |
-| _Screenshot placeholder_ | _Screenshot placeholder_ |
+| ![AI Content Assistant home screen](docs/screenshots/home.png) | ![Generated video titles](docs/screenshots/generated-titles.png) |
 
 ## 🚀 Quick start
 
